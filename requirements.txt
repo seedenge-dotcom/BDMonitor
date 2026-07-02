@@ -1,0 +1,5 @@
+customtkinter
+requests
+python-telegram-bot
+pillow
+pyinstaller

@@ -1,0 +1,9 @@
+{
+    "refresh": 5,
+    "telegram_token": "",
+    "telegram_chat_id": "",
+    "alarm_rider": 2,
+    "alarm_remain": 20,
+    "theme": "dark",
+    "window_top": true
+}
